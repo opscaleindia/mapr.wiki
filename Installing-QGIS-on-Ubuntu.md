@@ -1,4 +1,4 @@
-### Replace 'codename' with your ubuntu version codename in BOTH lines below. 
+### Replace 'codename' with your ubuntu version codename (eg. bionic) in BOTH lines below. 
 
 
 
