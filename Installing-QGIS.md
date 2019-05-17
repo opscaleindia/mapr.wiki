@@ -1,5 +1,6 @@
-'''
 # Replace 'codename' with your ubuntu version codename in BOTH lines below. 
+
+'''
 
 sudo sh -c 'echo "deb http://qgis.org/debian codename main" >> /etc/apt/sources.list'  
 
